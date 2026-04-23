@@ -129,7 +129,7 @@ function Checkout() {
       });
       if (paymentMethod === "cod") {
         // dispatch(addMyOrder(result.data));
-        // navigate("/order-placed");
+        navigate("/order-placed");
         console.log(result);
       } else {
         // openRazorpayWindow(result.data.orderId, result.data.razorOrder);
